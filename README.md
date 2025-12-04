@@ -599,21 +599,8 @@ CREATE TABLE vote (
 
 ---
 
-## 📸 Screenshots
 
-### Home Page
-The main feed displays all questions with sorting options and sidebar navigation.
 
-### Question Detail
-View full question with answers, vote functionality, and rich text rendering.
-
-### Ask Question
-Rich text editor with formatting toolbar and tag suggestions.
-
-### Dark Mode
-Seamless dark mode support across all pages.
-
----
 
 ## 🤝 Contributing
 
