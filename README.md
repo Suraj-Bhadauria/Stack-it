@@ -27,7 +27,6 @@ A modern, full-stack Q&A forum platform inspired by Stack Overflow, built with F
   - [Frontend Setup](#frontend-setup)
 - [API Documentation](#-api-documentation)
 - [Database Schema](#-database-schema)
-- [Screenshots](#-screenshots)
 - [Contributing](#-contributing)
 - [License](#-license)
 
